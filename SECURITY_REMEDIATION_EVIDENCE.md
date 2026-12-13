@@ -7,7 +7,7 @@
 - Added automated regression tests and a read-only licensing workflow.
 
 ## Regression evidence
-- [Licensing Regression Tests run 49150609465](https://github.com/eibethsgm-oss/iBethSGM-Creative-Commons/actions/runs/49150609465): passed; 3 tests passed, 0 failed.
+- [Licensing Regression Tests run 49150609465](https://github.com/eibethsgm-oss/iBethSGM-Creative-Commons/actions/runs/49150609465): 3 tests passed, 0 failed.
 
 ## Residual risks / required maintainer action
 - Confirm ownership/provenance of existing and future content before applying file-level notices or redistributing imported material.
